@@ -1,0 +1,37 @@
+# Telegram Bot Framework
+aiogram==3.13.1
+aiohttp==3.10.10
+
+# Google Gen AI SDK (unified SDK for Gemini + Image Generation)
+# Supports: Gemini text, Imagen 3.0, Gemini Image models
+google-genai>=1.12.0
+
+# Image Processing
+Pillow==10.4.0
+opencv-python==4.10.0.84
+numpy==1.26.4
+
+# Redis for FSM storage (optional, enable with USE_REDIS=true)
+# redis>=5.0 has built-in async support, aioredis is deprecated
+redis==5.2.0
+
+# AWS S3 Compatible Storage (optional)
+# aioboto3 will install boto3 as dependency
+aioboto3==13.2.0
+
+# Environment Variables
+python-dotenv==1.0.1
+
+# Async utilities
+aiofiles==24.1.0
+
+# HTTP client
+httpx>=0.28.1
+
+# Validation
+pydantic==2.9.2
+pydantic-settings==2.6.0
+
+# Observability & Error Tracking
+sentry-sdk[aiohttp]>=2.0.0
+

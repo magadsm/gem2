@@ -1,0 +1,39 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+.env/
+
+# Environment files
+.env
+
+# Packaging / build
+build/
+dist/
+*.egg-info/
+
+# IDE / editor
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Generated assets/screenshots
+assets/
+
+# Local runtime data
+storage/database/*.sqlite3
+storage/database/orders.json
+storage/database/users.json
+storage/users/
+
+# OS files
+.DS_Store
+Thumbs.db
+
